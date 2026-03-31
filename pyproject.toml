@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "skill-ecosystem-simulation"
+version = "1.0.0"
+description = "Ecological dynamics applied to agent skill ecosystems — Lotka-Volterra, trophic flows, succession, symbiosis, speciation"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{name = "Proto Labs", email = "proto.labs.rnd@gmail.com"}]
+keywords = ["simulation", "ecology", "lotka-volterra", "agent", "skills", "ecosystem"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+skill-ecosystem = "skill_ecosystem.simulation:main"
+
+[tool.setuptools.packages.find]
+include = ["skill_ecosystem*"]
